@@ -1,5 +1,7 @@
-# whatsup
-my first repository on github
-I am a 2nd Year IT student 
-I am here to learn and explore GitHub and do some great things
-Let's do it!
+HELLO
+
+How are we doing everybody welcome to my GitHUb!
+
+Here, we will do some spectacular things together!
+
+I GUESS BRO
